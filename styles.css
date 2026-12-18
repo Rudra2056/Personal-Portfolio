@@ -320,3 +320,66 @@ img { display: block; max-width: 100%; }
   .contact { margin-top: 48px; padding: 56px 20px; }
   .footer { flex-direction: column; align-items: center; gap: 6px; }
 }
+
+/* ---------- Additions: lead, project thumbs, timeline ---------- */
+.lead {
+  max-width: 46ch;
+  color: var(--muted);
+  font-size: 16px;
+  margin-top: -8px;
+}
+.thumb { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; padding: 22px; text-align: left; }
+.thumb-title {
+  color: #2a2a28;
+  font-size: clamp(20px, 2.4vw, 28px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  max-width: 14ch;
+}
+.stack { display: flex; flex-wrap: wrap; gap: 6px; }
+.stack span {
+  background: #fff;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.timeline {
+  margin-top: 16px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  text-align: left;
+}
+.timeline-card { border-radius: var(--radius-lg); padding: 28px; }
+.timeline-card h3 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.timeline-card ul + h3 { margin-top: 24px; }
+.timeline-card ul { list-style: none; }
+.timeline-card li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.timeline-card li:first-child { border-top: 0; }
+.timeline-card strong { display: block; font-size: 15px; font-weight: 700; }
+.timeline-card strong a:hover { opacity: .6; }
+.timeline-card li span { display: block; font-size: 14px; color: var(--muted); }
+.timeline-card time { flex-shrink: 0; font-size: 13px; color: var(--muted); white-space: nowrap; }
+
+@media (max-width: 760px) {
+  .timeline { grid-template-columns: 1fr; }
+  .timeline-card li { flex-direction: column; gap: 2px; }
+}
