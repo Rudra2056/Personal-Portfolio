@@ -17,7 +17,7 @@ Content comes from the CV in `assets/`. These are still missing:
 
 `CNAME` is set for GitHub Pages. To use it:
 
-1. Repo Settings → Pages → deploy from your default branch, root folder.
+1. Repo Settings → Pages → Source: **GitHub Actions**. The workflow in `.github/workflows/deploy.yml` deploys on every push to `main`.
 2. At your DNS provider for the `.com.np` domain, add A records for `@` pointing to
    `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`,
    and a CNAME record for `www` pointing to `rudra2056.github.io`.
