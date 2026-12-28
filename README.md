@@ -4,20 +4,14 @@ Personal portfolio for Rudra Bahadur Sunuwar. Plain HTML, CSS and JS, no build s
 
 Layout and style were inspired by a minimal portfolio shot on Dribbble (light grey, rounded cards, centred hero). It is not a copy.
 
-## What to fill in
+## Still to do
 
-Every placeholder is in square brackets and marked with a `TODO` comment in `index.html`.
+Content comes from the CV in `assets/`. These are still missing:
 
-- [ ] Email address (top bar text, Copy button `data-email`, and the "Email me" `mailto:` link)
-- [ ] CV: add `assets/cv.pdf`
-- [ ] LinkedIn and Instagram URLs (GitHub is already linked). Remove any you don't use.
-- [ ] Photo: replace `assets/avatar.svg` with a square photo and update the `src`
-- [ ] Headline in the hero
-- [ ] Tools strip: six tools you actually use, or delete the section
-- [ ] "What I do" line and the four areas
-- [ ] Projects: name, one-line description, year, link, and a screenshot in `assets/`
-- [ ] WhatsApp number in `https://wa.me/<number>` (international format, no + or spaces), or delete the button
-- [ ] Meta description in `<head>`
+- [ ] Photo: replace `assets/avatar.svg` with a square photo and update the `src` in `index.html`
+- [ ] Project links: each project card needs a GitHub repo or demo link (see the TODO in `index.html`)
+- [ ] Project screenshots, if you have them (optional; the cards work without them)
+- [ ] Project years: the CV doesn't give them, so the cards say Academic or Personal instead
 
 ## Deploying to rudrasunuwar.com.np
 
